@@ -1,0 +1,692 @@
+MAG_ID,Bacteria,ORF,Score,NAME,Description,Toxin_confidence_level
+1099,Bacteroides,21_1,354.2,tlyC,putative hemolysin,Non-secreted Toxin
+1099,Bacteroides,29_1,889.8,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1099,Bacteroides,29_2,63.8,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,33_1,90.6,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+1099,Bacteroides,35_11,322.9,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,36_4,65.3,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Secreted Toxin
+1099,Bacteroides,41_3,131.7,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,42_5,40.8,Plasmid_stabil,Plasmid stabilisation system protein,Non-secreted Toxin
+1099,Bacteroides,42_5,68.4,RelE_StbE,"addiction module toxin, RelE/StbE family",Non-secreted Toxin
+1099,Bacteroides,42_5,65.3,TIGR00053,"addiction module toxin component, YafQ family",Non-secreted Toxin
+1099,Bacteroides,43_5,72.2,Epimerase_Csub,UDP-glucose 4-epimerase C-term subunit,Non-secreted Toxin
+1099,Bacteroides,49_3,63.4,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+1099,Bacteroides,54_1,41.7,tlyC,putative hemolysin,Non-secreted Toxin
+1099,Bacteroides,57_1,93.9,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1099,Bacteroides,57_2,185.4,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,59_2,83.5,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+1099,Bacteroides,66_4,112.2,Peptidase_M16,Insulinase (Peptidase family M16),Non-secreted Toxin
+1099,Bacteroides,66_4,68.9,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Non-secreted Toxin
+1099,Bacteroides,66_4,117.5,Peptidase_M16_C,Peptidase M16 inactive domain,Non-secreted Toxin
+1099,Bacteroides,75_5,190.8,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,79_5,76.5,Peptidase_M16,Insulinase (Peptidase family M16),Secreted Toxin
+1099,Bacteroides,79_5,60,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Secreted Toxin
+1099,Bacteroides,79_5,88.9,Peptidase_M16_C,Peptidase M16 inactive domain,Secreted Toxin
+1099,Bacteroides,83_28,938.6,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1099,Bacteroides,83_29,162.2,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,83_32,88.5,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+1099,Bacteroides,85_4,62.9,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Non-secreted Toxin
+1099,Bacteroides,85_4,105.5,Peptidase_M16_C,Peptidase M16 inactive domain,Non-secreted Toxin
+1099,Bacteroides,85_4,56.1,Peptidase_M16,Insulinase (Peptidase family M16),Non-secreted Toxin
+1099,Bacteroides,86_1,94,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,86_2,919.2,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1099,Bacteroides,92_2,65,Plasmid_killer,Plasmid maintenance system killer protein,Non-secreted Toxin
+1099,Bacteroides,93_12,384.8,tlyC,putative hemolysin,Non-secreted Toxin
+1099,Bacteroides,98_7,103.2,PLDc_2,PLD-like domain,Secreted Toxin
+1099,Bacteroides,98_16,57.2,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,98_17,902.4,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+1099,Bacteroides,105_5,44.9,hya,hyaluronoglucosaminidase [EC:3.2.1.35],Secreted Toxin
+1099,Bacteroides,105_8,990.7,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1099,Bacteroides,105_9,183.9,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,110_13,146.8,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,110_14,1109.2,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1099,Bacteroides,112_6,68,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+1099,Bacteroides,116_2,60.9,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Secreted Toxin
+1099,Bacteroides,129_2,198.2,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,147_4,109.1,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+1099,Bacteroides,154_6,43.3,Cupin_2,Cupin domain,Non-secreted Toxin
+1099,Bacteroides,161_1,197.3,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,161_3,856,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1099,Bacteroides,166_5,90.9,Peptidase_M16,Insulinase (Peptidase family M16),Secreted Toxin
+1099,Bacteroides,166_5,51.6,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Secreted Toxin
+1099,Bacteroides,166_5,126,Peptidase_M16_C,Peptidase M16 inactive domain,Secreted Toxin
+1099,Bacteroides,180_1,92.2,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1099,Bacteroides,185_9,45.7,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Non-secreted Toxin
+1099,Bacteroides,185_9,96.4,Peptidase_M16_C,Peptidase M16 inactive domain,Non-secreted Toxin
+1099,Bacteroides,190_3,363.6,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1099,Bacteroides,200_3,76.4,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,204_5,47.7,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+1099,Bacteroides,224_1,178.1,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,238_1,44.1,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,250_3,52.3,Cupin_2,Cupin domain,Non-secreted Toxin
+1099,Bacteroides,253_4,63.6,Kelch_6,Kelch motif,Secreted Toxin
+1099,Bacteroides,259_1,326,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1099,Bacteroides,277_1,854.2,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1099,Bacteroides,278_7,70.7,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Secreted Toxin
+1099,Bacteroides,298_1,112.8,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1099,Bacteroides,298_2,95.8,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,325_4,116.3,PLDc_2,PLD-like domain,Non-secreted Toxin
+1099,Bacteroides,334_4,327.5,Caps_assemb_Wzi,Capsule assembly protein Wzi,Secreted Toxin
+1099,Bacteroides,341_1,94,Peptidase_M16_C,Peptidase M16 inactive domain,Non-secreted Toxin
+1099,Bacteroides,341_1,63.4,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Non-secreted Toxin
+1099,Bacteroides,341_1,68.5,Peptidase_M16,Insulinase (Peptidase family M16),Non-secreted Toxin
+1099,Bacteroides,351_7,52,PA14,PA14 domain,Secreted Toxin
+1099,Bacteroides,351_8,66.8,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Secreted Toxin
+1099,Bacteroides,351_12,45.2,hya,hyaluronoglucosaminidase [EC:3.2.1.35],Secreted Toxin
+1099,Bacteroides,351_13,51.7,PA14,PA14 domain,Secreted Toxin
+1099,Bacteroides,371_2,56.3,Cupin_2,Cupin domain,Non-secreted Toxin
+1099,Bacteroides,374_1,71.7,Epimerase_Csub,UDP-glucose 4-epimerase C-term subunit,Non-secreted Toxin
+1099,Bacteroides,383_4,62,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+1099,Bacteroides,387_4,47.9,Glyoxalase,Glyoxalase/Bleomycin resistance protein/Dioxygenase superfamily,Non-secreted Toxin
+1099,Bacteroides,392_2,975.7,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1099,Bacteroides,412_3,47.2,tccC,insecticidal toxin complex protein TccC,Non-secreted Toxin
+1099,Bacteroides,419_4,47.5,Cupin_2,Cupin domain,Non-secreted Toxin
+1099,Bacteroides,437_1,370.7,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1099,Bacteroides,437_2,96.7,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,437_3,203.9,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+1099,Bacteroides,442_4,847.1,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1099,Bacteroides,442_6,179.5,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,444_1,182.2,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,458_3,341.5,tlyC,putative hemolysin,Non-secreted Toxin
+1099,Bacteroides,470_4,76.7,PA14,PA14 domain,Secreted Toxin
+1099,Bacteroides,471_1,57.9,rtxA1,structural toxin protein (hemagglutinin\/hemolysin) RtxA,Non-secreted Toxin
+1099,Bacteroides,478_1,72.7,Zeta_toxin,Zeta toxin,Non-secreted Toxin
+1099,Bacteroides,478_6,147.6,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,488_3,165.6,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,488_4,307,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1099,Bacteroides,502_2,529.5,hya,hyaluronoglucosaminidase [EC:3.2.1.35],Secreted Toxin
+1099,Bacteroides,506_4,40.2,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Secreted Toxin
+1099,Bacteroides,510_1,43,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+1099,Bacteroides,516_2,285.1,tlyC,putative hemolysin,Non-secreted Toxin
+1099,Bacteroides,548_1,110,Caps_assemb_Wzi,Capsule assembly protein Wzi,Secreted Toxin
+1099,Bacteroides,560_1,72.1,rtxA1,structural toxin protein (hemagglutinin\/hemolysin) RtxA,Non-secreted Toxin
+1099,Bacteroides,572_1,585.4,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1099,Bacteroides,577_1,1086.9,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1099,Bacteroides,577_3,188.1,tolC,outer membrane protein,Non-secreted Toxin
+1099,Bacteroides,595_4,648,GGGtGRT,GGGtGRT protein,Non-secreted Toxin
+1099,Bacteroides,607_1,313.7,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1099,Bacteroides,607_2,154.6,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,610_2,309.8,tolC,outer membrane protein,Non-secreted Toxin
+1099,Bacteroides,612_2,117.1,Nitroreductase,Nitroreductase family,Secreted Toxin
+1099,Bacteroides,614_8,52.3,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Secreted Toxin
+1099,Bacteroides,617_3,488.6,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1099,Bacteroides,617_4,146.4,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,624_3,303.8,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,630_2,49.5,Glyoxalase,Glyoxalase/Bleomycin resistance protein/Dioxygenase superfamily,Non-secreted Toxin
+1099,Bacteroides,630_3,145.1,tolC,outer membrane protein,Secreted Toxin
+1099,Bacteroides,651_4,50.9,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+1236,Tolumonas,2_1,42.7,Plasmid_stabil,Plasmid stabilisation system protein,Non-secreted Toxin
+1236,Tolumonas,3_4,200.5,T_hemolysin,Thermostable hemolysin,Non-secreted Toxin
+1236,Tolumonas,4_1,791.8,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1236,Tolumonas,10_2,114.7,Plasmid_killer,Plasmid maintenance system killer protein,Non-secreted Toxin
+1236,Tolumonas,25_9,114.1,Plasmid_killer,Plasmid maintenance system killer protein,Non-secreted Toxin
+1236,Tolumonas,53_1,788.3,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1236,Tolumonas,55_2,116.6,YafO_toxin,"Toxin YafO, type II toxin-antitoxin system",Non-secreted Toxin
+1236,Tolumonas,57_23,398.6,tlyC,putative hemolysin,Secreted Toxin
+1236,Tolumonas,70_11,41.3,TetR_C_6,Bacterial transcriptional repressor,Non-secreted Toxin
+1236,Tolumonas,74_22,91.3,Glyoxalase,Glyoxalase/Bleomycin resistance protein/Dioxygenase superfamily,Non-secreted Toxin
+1236,Tolumonas,80_5,108.9,Epimerase_Csub,UDP-glucose 4-epimerase C-term subunit,Non-secreted Toxin
+1236,Tolumonas,92_4,42.7,NTP_transf_2,Nucleotidyltransferase domain,Non-secreted Toxin
+1236,Tolumonas,104_5,48.5,Porin_1,Gram-negative porin,Non-secreted Toxin
+1236,Tolumonas,112_5,80.7,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+1236,Tolumonas,147_5,415.7,tolC,outer membrane protein,Secreted Toxin
+1236,Tolumonas,186_2,47.8,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+1236,Tolumonas,198_1,47.8,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+1236,Tolumonas,209_8,116.5,Peptidase_M16,Insulinase (Peptidase family M16),Non-secreted Toxin
+1236,Tolumonas,209_8,93.3,Peptidase_M16_C,Peptidase M16 inactive domain,Non-secreted Toxin
+1236,Tolumonas,209_16,95.1,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+1236,Tolumonas,223_1,45.8,Cupin_2,Cupin domain,Non-secreted Toxin
+1236,Tolumonas,235_2,43.2,tccC,insecticidal toxin complex protein TccC,Non-secreted Toxin
+1236,Tolumonas,239_1,129.1,tolC,outer membrane protein,Non-secreted Toxin
+1236,Tolumonas,252_7,115.6,tolC,outer membrane protein,Secreted Toxin
+1236,Tolumonas,260_3,877.3,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+1236,Tolumonas,327_2,60.1,PLDc_2,PLD-like domain,Non-secreted Toxin
+1236,Tolumonas,328_8,77.9,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+1236,Tolumonas,333_2,85.9,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+1236,Tolumonas,353_3,559.5,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1236,Tolumonas,362_9,121.7,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+1236,Tolumonas,365_5,78.9,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+1236,Tolumonas,376_1,74.7,PLDc_2,PLD-like domain,Non-secreted Toxin
+1236,Tolumonas,385_5,467.5,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+1236,Tolumonas,389_10,40.4,Cupin_2,Cupin domain,Non-secreted Toxin
+1236,Tolumonas,389_21,558.3,tlyC,putative hemolysin,Non-secreted Toxin
+1236,Tolumonas,423_1,78.5,eta,exfoliative toxin A\/B,Non-secreted Toxin
+1236,Tolumonas,440_2,40.1,Cupin_2,Cupin domain,Non-secreted Toxin
+1236,Tolumonas,451_1,108.3,YdfZ,YdfZ protein,Non-secreted Toxin
+1236,Tolumonas,469_3,165.7,tolC,outer membrane protein,Secreted Toxin
+1236,Tolumonas,472_2,208.7,tolC,outer membrane protein,Secreted Toxin
+1236,Tolumonas,477_23,55.6,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+1236,Tolumonas,487_4,83.4,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+1236,Tolumonas,503_1,71,Porin_1,Gram-negative porin,Secreted Toxin
+1236,Tolumonas,512_2,223.8,tlyC,putative hemolysin,Non-secreted Toxin
+1236,Tolumonas,521_15,122.1,PLDc_2,PLD-like domain,Non-secreted Toxin
+1236,Tolumonas,528_6,539.5,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1236,Tolumonas,530_6,147,tolC,outer membrane protein,Secreted Toxin
+1236,Tolumonas,531_1,287.6,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1236,Tolumonas,531_2,210,tolC,outer membrane protein,Secreted Toxin
+1236,Tolumonas,534_1,1119,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+1236,Tolumonas,539_2,93.8,hlyA,hemolysin A,Non-secreted Toxin
+1236,Tolumonas,539_2,53.6,HemolysinCabind,Hemolysin-type calcium-binding repeat (2 copies),Non-secreted Toxin
+1236,Tolumonas,539_2,67,cyaA,anthrax edema toxin adenylate cyclase [EC:4.6.1.1],Non-secreted Toxin
+1556,Methanomethylovorans,28_3,43.5,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+1556,Methanomethylovorans,85_5,149.3,TfuA,TfuA-like protein,Non-secreted Toxin
+1556,Methanomethylovorans,94_2,91.8,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+1556,Methanomethylovorans,94_2,143.7,antibiot_sagB,SagB-type dehydrogenase domain,Non-secreted Toxin
+1556,Methanomethylovorans,104_2,50,Fe_dep_repr_C,"Iron dependent repressor, metal binding and dimerisation domain",Non-secreted Toxin
+1556,Methanomethylovorans,104_2,51.1,Fe_dep_repress,"Iron dependent repressor, N-terminal DNA binding domain",Non-secreted Toxin
+1556,Methanomethylovorans,106_1,100.6,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+1556,Methanomethylovorans,134_7,53.5,PLDc_2,PLD-like domain,Non-secreted Toxin
+1556,Methanomethylovorans,143_6,64.6,Fe_dep_repr_C,"Iron dependent repressor, metal binding and dimerisation domain",Non-secreted Toxin
+1556,Methanomethylovorans,143_6,67.6,Fe_dep_repress,"Iron dependent repressor, N-terminal DNA binding domain",Non-secreted Toxin
+1556,Methanomethylovorans,149_8,50.2,Cupin_2,Cupin domain,Non-secreted Toxin
+1556,Methanomethylovorans,152_1,55,Cupin_2,Cupin domain,Non-secreted Toxin
+1556,Methanomethylovorans,169_1,70.5,PKD,PKD domain,Non-secreted Toxin
+1556,Methanomethylovorans,173_1,53.4,NTP_transf_2,Nucleotidyltransferase domain,Non-secreted Toxin
+1556,Methanomethylovorans,191_2,90.5,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+1556,Methanomethylovorans,201_1,52.1,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1556,Methanomethylovorans,214_1,85.4,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+1556,Methanomethylovorans,214_1,135.5,antibiot_sagB,SagB-type dehydrogenase domain,Non-secreted Toxin
+1556,Methanomethylovorans,216_9,142.5,PTS_2-RNA,"RNA 2'-phosphotransferase, Tpt1 / KptA family",Non-secreted Toxin
+1556,Methanomethylovorans,218_2,51.8,Cupin_2,Cupin domain,Non-secreted Toxin
+1556,Methanomethylovorans,283_9,507.2,tlyC,putative hemolysin,Non-secreted Toxin
+1556,Methanomethylovorans,298_1,57.3,NTP_transf_2,Nucleotidyltransferase domain,Non-secreted Toxin
+1556,Methanomethylovorans,302_2,54.6,PLDc_2,PLD-like domain,Non-secreted Toxin
+1556,Methanomethylovorans,348_6,44.1,PKD,PKD domain,Secreted Toxin
+1556,Methanomethylovorans,355_10,56.8,Cupin_2,Cupin domain,Non-secreted Toxin
+1556,Methanomethylovorans,373_3,42.9,MutL,MutL protein,Non-secreted Toxin
+1872,Bifidobacterium,24_17,51.3,RelB,RelB antitoxin,Non-secreted Toxin
+1872,Bifidobacterium,27_5,75.8,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+1872,Bifidobacterium,45_24,54.9,PLDc_2,PLD-like domain,Non-secreted Toxin
+1872,Bifidobacterium,46_9,53.5,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+1872,Bifidobacterium,69_1,89.7,Epimerase_Csub,UDP-glucose 4-epimerase C-term subunit,Non-secreted Toxin
+1872,Bifidobacterium,69_3,64.8,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+1872,Bifidobacterium,75_14,219,tlyC,putative hemolysin,Secreted Toxin
+1872,Bifidobacterium,76_1,236.7,hlyIII,hemolysin III,Non-secreted Toxin
+1872,Bifidobacterium,76_12,59.1,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+1872,Bifidobacterium,83_3,52.7,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Secreted Toxin
+1872,Bifidobacterium,100_3,55.3,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+1872,Bifidobacterium,111_3,40.5,Epimerase_Csub,UDP-glucose 4-epimerase C-term subunit,Non-secreted Toxin
+1872,Bifidobacterium,113_3,71.3,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+1872,Bifidobacterium,139_8,50.7,entB,probable enterotoxin B,Secreted Toxin
+1872,Bifidobacterium,150_1,432.5,NEU1,Sialidase-1,Secreted Toxin
+1872,Bifidobacterium,150_2,405.1,NEU1,Sialidase-1,Secreted Toxin
+1872,Bifidobacterium,160_8,580,hya,hyaluronoglucosaminidase [EC:3.2.1.35],Secreted Toxin
+1872,Bifidobacterium,162_18,40.9,PLDc_2,PLD-like domain,Non-secreted Toxin
+1872,Bifidobacterium,169_3,62.4,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+1872,Bifidobacterium,169_3,45.6,Peptidase_S26,"Signal peptidase, peptidase S26",Non-secreted Toxin
+1872,Bifidobacterium,172_1,465,tlyC,putative hemolysin,Secreted Toxin
+1872,Bifidobacterium,173_3,40.1,Glyoxalase,Glyoxalase/Bleomycin resistance protein/Dioxygenase superfamily,Non-secreted Toxin
+1872,Bifidobacterium,203_2,69.8,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+1872,Bifidobacterium,212_2,62.2,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+1872,Bifidobacterium,229_12,472.2,tlyC,putative hemolysin,Non-secreted Toxin
+1872,Bifidobacterium,237_5,105.7,hlyIII,hemolysin III,Non-secreted Toxin
+1872,Bifidobacterium,257_3,42.9,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+1872,Bifidobacterium,266_8,354.3,hya,hyaluronoglucosaminidase [EC:3.2.1.35],Secreted Toxin
+1872,Bifidobacterium,269_2,223.3,hlyIII,hemolysin III,Secreted Toxin
+1936,Limnohabitans,4_13,84.3,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+1936,Limnohabitans,4_25,63.9,tolC,outer membrane protein,Secreted Toxin
+1936,Limnohabitans,4_28,846.1,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1936,Limnohabitans,9_23,83,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+1936,Limnohabitans,11_4,211.3,shlB,hemolysin activation\/secretion protein,Secreted Toxin
+1936,Limnohabitans,11_5,118.1,HlyC,RTX toxin acyltransferase family,Non-secreted Toxin
+1936,Limnohabitans,11_7,288.3,shlA,hemolysin,Non-secreted Toxin
+1936,Limnohabitans,11_7,1468.4,fhaB,filamentous hemagglutinin,Non-secreted Toxin
+1936,Limnohabitans,11_7,116.7,Haemagg_act,haemagglutination activity domain,Non-secreted Toxin
+1936,Limnohabitans,13_10,116.4,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+1936,Limnohabitans,17_8,68.7,VCBS,"Repeat domain in Vibrio, Colwellia, Bradyrhizobium and Shewanella",Secreted Toxin
+1936,Limnohabitans,19_6,105,APH,Phosphotransferase enzyme family,Secreted Toxin
+1936,Limnohabitans,21_16,47.8,eta,exfoliative toxin A\/B,Non-secreted Toxin
+1936,Limnohabitans,22_14,50.9,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+1936,Limnohabitans,22_21,165.5,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+1936,Limnohabitans,26_3,106.3,tolC,outer membrane protein,Non-secreted Toxin
+1936,Limnohabitans,26_5,955.8,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+1936,Limnohabitans,27_29,44.6,PLDc_2,PLD-like domain,Non-secreted Toxin
+1936,Limnohabitans,27_99,534.2,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1936,Limnohabitans,27_112,173.5,tolC,outer membrane protein,Secreted Toxin
+1936,Limnohabitans,29_11,41.2,TraF_Ti,conjugative transfer signal peptidase TraF,Non-secreted Toxin
+1936,Limnohabitans,29_11,50.9,Peptidase_S26,"Signal peptidase, peptidase S26",Non-secreted Toxin
+1936,Limnohabitans,29_11,68.5,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+1936,Limnohabitans,34_19,872.6,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+1936,Limnohabitans,36_12,123.6,PLDc_2,PLD-like domain,Non-secreted Toxin
+1936,Limnohabitans,36_13,69.9,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+1936,Limnohabitans,37_21,551.7,tlyC,putative hemolysin,Secreted Toxin
+1936,Limnohabitans,37_28,95.7,PemK,PemK-like protein,Non-secreted Toxin
+1936,Limnohabitans,38_17,107.6,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+1936,Limnohabitans,38_45,75.7,CcdA,Post-segregation antitoxin CcdA,Non-secreted Toxin
+1936,Limnohabitans,38_46,143.1,TetR,Bacterial transcriptional repressor,Non-secreted Toxin
+1936,Limnohabitans,38_49,41.4,Cupin_2,Cupin domain,Non-secreted Toxin
+1936,Limnohabitans,38_81,94.2,Epimerase_Csub,UDP-glucose 4-epimerase C-term subunit,Non-secreted Toxin
+1936,Limnohabitans,43_64,85.2,PLDc_2,PLD-like domain,Secreted Toxin
+1936,Limnohabitans,43_66,48.2,entB,probable enterotoxin B,Secreted Toxin
+1936,Limnohabitans,47_19,469,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1936,Limnohabitans,47_20,237.7,tolC,outer membrane protein,Secreted Toxin
+1936,Limnohabitans,48_55,67.3,Glyoxalase,Glyoxalase/Bleomycin resistance protein/Dioxygenase superfamily,Non-secreted Toxin
+1936,Limnohabitans,54_10,40,Entericidin,Entericidin EcnA/B family,Secreted Toxin
+1936,Limnohabitans,55_12,112.4,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+1936,Limnohabitans,55_16,45.2,Porin_1,Gram-negative porin,Non-secreted Toxin
+1936,Limnohabitans,56_36,996.5,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+1936,Limnohabitans,60_6,103.9,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+1936,Limnohabitans,64_14,80.9,Kelch_6,Kelch motif,Secreted Toxin
+1936,Limnohabitans,64_22,85.1,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+2466,Tolumonas,5_3,236.6,tlyC,putative hemolysin,Non-secreted Toxin
+2466,Tolumonas,14_3,44.2,Glyoxalase,Glyoxalase/Bleomycin resistance protein/Dioxygenase superfamily,Non-secreted Toxin
+2466,Tolumonas,20_2,990.7,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+2466,Tolumonas,28_3,108.6,tolC,outer membrane protein,Secreted Toxin
+2466,Tolumonas,34_8,139.5,tolC,outer membrane protein,Secreted Toxin
+2466,Tolumonas,40_11,221.9,tlyC,putative hemolysin,Non-secreted Toxin
+2466,Tolumonas,42_2,41.5,TetR_C_6,Bacterial transcriptional repressor,Non-secreted Toxin
+2466,Tolumonas,55_1,86.8,hlyA,hemolysin A,Non-secreted Toxin
+2466,Tolumonas,55_1,62,HemolysinCabind,Hemolysin-type calcium-binding repeat (2 copies),Non-secreted Toxin
+2466,Tolumonas,55_1,58.1,cyaA,anthrax edema toxin adenylate cyclase [EC:4.6.1.1],Non-secreted Toxin
+2466,Tolumonas,61_3,799.1,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2466,Tolumonas,61_4,43.6,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+2466,Tolumonas,79_3,73.7,Porin_1,Gram-negative porin,Secreted Toxin
+2466,Tolumonas,84_5,91.6,CcdA,Post-segregation antitoxin CcdA,Non-secreted Toxin
+2466,Tolumonas,87_8,51.6,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+2466,Tolumonas,125_2,60.5,PKD,PKD domain,Secreted Toxin
+2466,Tolumonas,125_3,100,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+2466,Tolumonas,131_6,105.5,Epimerase_Csub,UDP-glucose 4-epimerase C-term subunit,Non-secreted Toxin
+2466,Tolumonas,134_2,71.3,tccC,insecticidal toxin complex protein TccC,Non-secreted Toxin
+2466,Tolumonas,145_1,79.3,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+2466,Tolumonas,146_9,73.9,Peptidase_M14,Zinc carboxypeptidase,Secreted Toxin
+2466,Tolumonas,154_3,119,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+2466,Tolumonas,175_1,57.5,eta,exfoliative toxin A\/B,Non-secreted Toxin
+2466,Tolumonas,193_2,105.4,Epimerase_Csub,UDP-glucose 4-epimerase C-term subunit,Non-secreted Toxin
+2466,Tolumonas,215_1,486.7,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2466,Tolumonas,218_11,56.2,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+2466,Tolumonas,222_1,242.8,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2466,Tolumonas,225_2,142.3,tolC,outer membrane protein,Secreted Toxin
+2466,Tolumonas,228_4,120.3,PLDc_2,PLD-like domain,Non-secreted Toxin
+2466,Tolumonas,240_2,46.2,Epimerase_Csub,UDP-glucose 4-epimerase C-term subunit,Non-secreted Toxin
+2466,Tolumonas,289_1,79.5,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+2466,Tolumonas,299_1,147.9,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2466,Tolumonas,329_3,150.7,tolC,outer membrane protein,Secreted Toxin
+2466,Tolumonas,334_1,585.8,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2466,Tolumonas,334_2,198.1,tolC,outer membrane protein,Secreted Toxin
+2466,Tolumonas,336_2,71.7,PLDc_2,PLD-like domain,Non-secreted Toxin
+2466,Tolumonas,351_2,113.6,tolC,outer membrane protein,Secreted Toxin
+2466,Tolumonas,381_9,229.5,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2466,Tolumonas,385_1,53.5,hlyA,hemolysin A,Non-secreted Toxin
+2466,Tolumonas,385_1,46.9,cyaA,anthrax edema toxin adenylate cyclase [EC:4.6.1.1],Non-secreted Toxin
+2466,Tolumonas,387_8,90.3,Glyoxalase,Glyoxalase/Bleomycin resistance protein/Dioxygenase superfamily,Non-secreted Toxin
+2466,Tolumonas,429_7,114.9,Peptidase_M16_C,Peptidase M16 inactive domain,Non-secreted Toxin
+2466,Tolumonas,429_7,41,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Non-secreted Toxin
+2466,Tolumonas,429_7,111.6,Peptidase_M16,Insulinase (Peptidase family M16),Non-secreted Toxin
+2466,Tolumonas,429_16,92.4,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+2466,Tolumonas,441_1,46.8,tccC,insecticidal toxin complex protein TccC,Non-secreted Toxin
+2466,Tolumonas,445_5,57.9,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+2466,Tolumonas,460_4,65.1,Plasmid_stabil,Plasmid stabilisation system protein,Non-secreted Toxin
+2466,Tolumonas,460_6,89.5,toxin_Txe_YoeB,"addiction module toxin, Txe/YoeB family",Non-secreted Toxin
+2466,Tolumonas,461_3,251.2,tlyC,putative hemolysin,Non-secreted Toxin
+2466,Tolumonas,476_4,43.3,NTP_transf_2,Nucleotidyltransferase domain,Non-secreted Toxin
+2466,Tolumonas,478_2,427.7,tolC,outer membrane protein,Secreted Toxin
+2466,Tolumonas,488_8,92.5,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+2466,Tolumonas,509_3,81.2,Nitroreductase,Nitroreductase family,Secreted Toxin
+2466,Tolumonas,516_2,727.3,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+2466,Tolumonas,545_3,546.6,tlyC,putative hemolysin,Non-secreted Toxin
+2561,Prevotella,9_2,52,Plasmid_killer,Plasmid maintenance system killer protein,Non-secreted Toxin
+2561,Prevotella,18_3,153.8,tolC,outer membrane protein,Secreted Toxin
+2561,Prevotella,18_5,543,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2561,Prevotella,51_4,56.8,tolC,outer membrane protein,Secreted Toxin
+2561,Prevotella,69_6,43.8,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Secreted Toxin
+2561,Prevotella,72_1,60.3,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+2561,Prevotella,93_2,61.5,NEU1,Sialidase-1,Non-secreted Toxin
+2561,Prevotella,107_2,112.5,Streptopain,Streptopain,Secreted Toxin
+2561,Prevotella,107_2,195.1,Peptidase_C10,Peptidase C10 family,Secreted Toxin
+2561,Prevotella,107_2,152.9,speB,streptopain,Secreted Toxin
+2561,Prevotella,111_3,55.7,Glyoxalase,Glyoxalase/Bleomycin resistance protein/Dioxygenase superfamily,Non-secreted Toxin
+2561,Prevotella,158_1,104.6,Peptidase_M16,Insulinase (Peptidase family M16),Non-secreted Toxin
+2561,Prevotella,165_7,158.7,speB,streptopain,Secreted Toxin
+2561,Prevotella,165_7,203.1,Peptidase_C10,Peptidase C10 family,Secreted Toxin
+2561,Prevotella,165_7,122.1,Streptopain,Streptopain,Secreted Toxin
+2561,Prevotella,180_8,65.6,Epimerase_Csub,UDP-glucose 4-epimerase C-term subunit,Non-secreted Toxin
+2561,Prevotella,198_1,48.2,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Non-secreted Toxin
+2561,Prevotella,198_1,113,Peptidase_M16_C,Peptidase M16 inactive domain,Non-secreted Toxin
+2561,Prevotella,219_1,42.1,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2561,Prevotella,219_2,134.3,tolC,outer membrane protein,Non-secreted Toxin
+2561,Prevotella,262_2,65.3,Peptidase_M16_C,Peptidase M16 inactive domain,Secreted Toxin
+2561,Prevotella,262_2,60,Peptidase_M16,Insulinase (Peptidase family M16),Secreted Toxin
+2561,Prevotella,262_2,77,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Secreted Toxin
+2561,Prevotella,279_8,258,tolC,outer membrane protein,Secreted Toxin
+2561,Prevotella,279_13,63.8,Cupin_2,Cupin domain,Non-secreted Toxin
+2561,Prevotella,291_1,52.6,PA14,PA14 domain,Non-secreted Toxin
+2561,Prevotella,339_1,55.1,Peptidase_M16_C,Peptidase M16 inactive domain,Secreted Toxin
+2561,Prevotella,339_1,47.9,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Secreted Toxin
+2561,Prevotella,339_1,84.6,Peptidase_M16,Insulinase (Peptidase family M16),Secreted Toxin
+2561,Prevotella,340_1,57.6,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+2561,Prevotella,348_2,48.3,PA14,PA14 domain,Non-secreted Toxin
+2561,Prevotella,364_1,207.3,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2561,Prevotella,372_3,75.8,Peptidase_M16_C,Peptidase M16 inactive domain,Non-secreted Toxin
+2561,Prevotella,374_1,46,tolC,outer membrane protein,Secreted Toxin
+2561,Prevotella,374_2,904.7,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+2561,Prevotella,384_4,270.7,tlyC,putative hemolysin,Non-secreted Toxin
+2561,Prevotella,385_5,108.4,tolC,outer membrane protein,Secreted Toxin
+2561,Prevotella,385_6,338,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2561,Prevotella,412_2,327.2,tlyC,putative hemolysin,Non-secreted Toxin
+2561,Prevotella,413_8,94.5,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+2561,Prevotella,417_24,629.1,GGGtGRT,GGGtGRT protein,Non-secreted Toxin
+2561,Prevotella,425_2,55.2,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+2561,Prevotella,432_2,657.8,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2561,Prevotella,449_6,273,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2561,Prevotella,471_1,144.3,tolC,outer membrane protein,Secreted Toxin
+2561,Prevotella,471_2,447.6,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2561,Prevotella,493_1,91.2,tolC,outer membrane protein,Secreted Toxin
+2561,Prevotella,493_2,409.4,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+2561,Prevotella,493_3,246.3,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2561,Prevotella,496_3,192.6,hlyIII,hemolysin III,Non-secreted Toxin
+2561,Prevotella,551_3,212.3,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2561,Prevotella,558_4,44,Peptidase_M16_C,Peptidase M16 inactive domain,Non-secreted Toxin
+2561,Prevotella,565_5,91.7,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+2561,Prevotella,565_6,82.1,Peptidase_M16_C,Peptidase M16 inactive domain,Secreted Toxin
+2561,Prevotella,565_6,53,Peptidase_M16,Insulinase (Peptidase family M16),Secreted Toxin
+2561,Prevotella,573_3,643.8,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2561,Prevotella,574_17,170.3,tolC,outer membrane protein,Secreted Toxin
+2561,Prevotella,588_3,121.5,PLDc_2,PLD-like domain,Secreted Toxin
+2561,Prevotella,591_6,113.6,PLDc_2,PLD-like domain,Non-secreted Toxin
+2639,Bacteroides,6_5,56.4,RecT,RecT family,Non-secreted Toxin
+2639,Bacteroides,15_2,201.6,hlyIII,hemolysin III,Non-secreted Toxin
+2639,Bacteroides,26_3,45.2,Cupin_2,Cupin domain,Non-secreted Toxin
+2639,Bacteroides,35_3,111.3,tolC,outer membrane protein,Non-secreted Toxin
+2639,Bacteroides,41_3,59.5,NVEALA,NVEALA protein,Secreted Toxin
+2639,Bacteroides,51_1,490.8,tlyC,putative hemolysin,Non-secreted Toxin
+2639,Bacteroides,55_2,270.4,tlyC,putative hemolysin,Non-secreted Toxin
+2639,Bacteroides,61_3,47.9,PLDc_2,PLD-like domain,Non-secreted Toxin
+2639,Bacteroides,76_3,120.6,Peptidase_M16,Insulinase (Peptidase family M16),Non-secreted Toxin
+2639,Bacteroides,76_3,132.2,Peptidase_M16_C,Peptidase M16 inactive domain,Non-secreted Toxin
+2639,Bacteroides,76_3,83.5,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Non-secreted Toxin
+2639,Bacteroides,80_1,55.9,PLDc_2,PLD-like domain,Non-secreted Toxin
+2639,Bacteroides,86_3,493.3,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2639,Bacteroides,108_2,314.4,tolC,outer membrane protein,Secreted Toxin
+2639,Bacteroides,109_3,61.5,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Non-secreted Toxin
+2639,Bacteroides,109_3,91.2,Peptidase_M16_C,Peptidase M16 inactive domain,Non-secreted Toxin
+2639,Bacteroides,109_3,61.4,Peptidase_M16,Insulinase (Peptidase family M16),Non-secreted Toxin
+2639,Bacteroides,111_1,45.9,PA14,PA14 domain,Secreted Toxin
+2639,Bacteroides,114_2,325.3,tlyC,putative hemolysin,Non-secreted Toxin
+2639,Bacteroides,119_1,45,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+2639,Bacteroides,123_2,338.5,tolC,outer membrane protein,Non-secreted Toxin
+2639,Bacteroides,128_2,104.1,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+2639,Bacteroides,164_2,47.2,tolC,outer membrane protein,Secreted Toxin
+2639,Bacteroides,164_3,113.9,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2639,Bacteroides,205_3,51.8,tolC,outer membrane protein,Secreted Toxin
+2639,Bacteroides,211_6,702.3,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+2639,Bacteroides,218_2,70.7,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+2639,Bacteroides,257_11,50,hya,hyaluronoglucosaminidase [EC:3.2.1.35],Secreted Toxin
+2639,Bacteroides,258_1,495.8,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2639,Bacteroides,259_3,49.2,Glyoxalase,Glyoxalase/Bleomycin resistance protein/Dioxygenase superfamily,Non-secreted Toxin
+2639,Bacteroides,280_1,120.9,PLDc_2,PLD-like domain,Non-secreted Toxin
+2639,Bacteroides,292_2,94.6,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+2639,Bacteroides,320_4,42.4,tolC,outer membrane protein,Secreted Toxin
+2639,Bacteroides,326_3,98.8,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+2639,Bacteroides,352_2,630.6,GGGtGRT,GGGtGRT protein,Non-secreted Toxin
+2639,Bacteroides,371_4,558.9,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2639,Bacteroides,371_5,70.4,tolC,outer membrane protein,Secreted Toxin
+2639,Bacteroides,389_2,41.2,Cupin_2,Cupin domain,Non-secreted Toxin
+2639,Bacteroides,398_2,45.7,Cupin_2,Cupin domain,Non-secreted Toxin
+2639,Bacteroides,400_4,40.5,NVEALA,NVEALA protein,Secreted Toxin
+2639,Bacteroides,400_6,41,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+2639,Bacteroides,414_19,51.6,Cupin_2,Cupin domain,Non-secreted Toxin
+2639,Bacteroides,414_22,58,hya,hyaluronoglucosaminidase [EC:3.2.1.35],Non-secreted Toxin
+2639,Bacteroides,415_3,48.4,Glyoxalase,Glyoxalase/Bleomycin resistance protein/Dioxygenase superfamily,Non-secreted Toxin
+2639,Bacteroides,419_22,42.1,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+2639,Bacteroides,437_1,100.5,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2639,Bacteroides,475_3,60.3,rtxA1,structural toxin protein (hemagglutinin\/hemolysin) RtxA,Non-secreted Toxin
+2639,Bacteroides,485_8,180.4,tolC,outer membrane protein,Secreted Toxin
+2639,Bacteroides,495_3,46.5,Kelch_6,Kelch motif,Secreted Toxin
+2639,Bacteroides,502_1,79.4,VCBS,"Repeat domain in Vibrio, Colwellia, Bradyrhizobium and Shewanella",Secreted Toxin
+2639,Bacteroides,504_1,802.7,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2639,Bacteroides,504_3,168.8,tolC,outer membrane protein,Secreted Toxin
+2639,Bacteroides,508_1,77.5,tolC,outer membrane protein,Secreted Toxin
+2639,Bacteroides,534_2,289.8,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2639,Bacteroides,539_4,45.1,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Secreted Toxin
+2639,Bacteroides,541_4,86.7,Peptidase_M16,Insulinase (Peptidase family M16),Secreted Toxin
+2639,Bacteroides,541_4,48.2,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Secreted Toxin
+2639,Bacteroides,541_4,107,Peptidase_M16_C,Peptidase M16 inactive domain,Secreted Toxin
+2639,Bacteroides,542_2,837.3,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2639,Bacteroides,543_4,41.1,PA14,PA14 domain,Secreted Toxin
+2639,Bacteroides,543_8,117.8,Nitroreductase,Nitroreductase family,Secreted Toxin
+2639,Bacteroides,555_7,54,Cupin_2,Cupin domain,Non-secreted Toxin
+2639,Bacteroides,569_5,40.3,Glyoxalase,Glyoxalase/Bleomycin resistance protein/Dioxygenase superfamily,Non-secreted Toxin
+2639,Bacteroides,579_19,117.4,PLDc_2,PLD-like domain,Non-secreted Toxin
+2639,Bacteroides,582_4,54.2,tolC,outer membrane protein,Secreted Toxin
+2639,Bacteroides,582_5,882.1,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+2639,Bacteroides,582_12,548.7,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2639,Bacteroides,582_13,56.3,tolC,outer membrane protein,Secreted Toxin
+2639,Bacteroides,593_2,50.6,PLDc_2,PLD-like domain,Non-secreted Toxin
+2639,Bacteroides,594_6,67.8,Epimerase_Csub,UDP-glucose 4-epimerase C-term subunit,Non-secreted Toxin
+2639,Bacteroides,614_1,65,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+2639,Bacteroides,628_2,927.8,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+2639,Bacteroides,628_2,49.4,tolC,outer membrane protein,Secreted Toxin
+2639,Bacteroides,638_7,77.2,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Secreted Toxin
+2639,Bacteroides,638_7,52.7,Peptidase_M16,Insulinase (Peptidase family M16),Secreted Toxin
+2639,Bacteroides,638_7,89.5,Peptidase_M16_C,Peptidase M16 inactive domain,Secreted Toxin
+2639,Bacteroides,642_1,72.5,VCBS,"Repeat domain in Vibrio, Colwellia, Bradyrhizobium and Shewanella",Secreted Toxin
+2639,Bacteroides,671_2,90.1,tolC,outer membrane protein,Secreted Toxin
+2639,Bacteroides,673_1,306.6,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2639,Bacteroides,673_2,78.7,tolC,outer membrane protein,Non-secreted Toxin
+2639,Bacteroides,673_3,311.2,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+2770,Prevotella,3_7,45,Lipocalin_6,Lipocalin-like domain,Non-secreted Toxin
+2770,Prevotella,9_1,57.7,Cupin_2,Cupin domain,Non-secreted Toxin
+2770,Prevotella,19_7,106.8,Nitroreductase,Nitroreductase family,Secreted Toxin
+2770,Prevotella,25_13,56.1,toxin_Txe_YoeB,"addiction module toxin, Txe/YoeB family",Non-secreted Toxin
+2770,Prevotella,40_4,120.4,PLDc_2,PLD-like domain,Non-secreted Toxin
+2770,Prevotella,41_3,56.5,Cupin_2,Cupin domain,Non-secreted Toxin
+2770,Prevotella,41_4,53.1,PLDc_2,PLD-like domain,Non-secreted Toxin
+2770,Prevotella,46_1,74.6,Peptidase_M16_C,Peptidase M16 inactive domain,Non-secreted Toxin
+2770,Prevotella,46_1,121.2,Peptidase_M16,Insulinase (Peptidase family M16),Non-secreted Toxin
+2770,Prevotella,46_6,78.3,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+2770,Prevotella,52_3,275.3,hya,hyaluronoglucosaminidase [EC:3.2.1.35],Secreted Toxin
+2770,Prevotella,52_4,76.1,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+2770,Prevotella,71_31,341.9,Caps_assemb_Wzi,Capsule assembly protein Wzi,Secreted Toxin
+2770,Prevotella,71_32,49.3,Lipocalin_6,Lipocalin-like domain,Secreted Toxin
+2770,Prevotella,71_42,104.4,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+2770,Prevotella,74_5,219,tolC,outer membrane protein,Non-secreted Toxin
+2770,Prevotella,74_20,63.8,Epimerase_Csub,UDP-glucose 4-epimerase C-term subunit,Non-secreted Toxin
+2770,Prevotella,81_11,257.3,tolC,outer membrane protein,Secreted Toxin
+2770,Prevotella,84_14,164.1,tolC,outer membrane protein,Non-secreted Toxin
+2770,Prevotella,90_7,52.2,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Secreted Toxin
+2770,Prevotella,102_2,971.2,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+2770,Prevotella,102_3,119.2,tolC,outer membrane protein,Secreted Toxin
+2770,Prevotella,104_11,921.9,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+2770,Prevotella,104_12,61.5,tolC,outer membrane protein,Secreted Toxin
+2770,Prevotella,106_7,42.1,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+2770,Prevotella,112_3,59.6,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+2770,Prevotella,113_5,85.4,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+2770,Prevotella,113_7,95.2,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+2770,Prevotella,116_3,81,hcnC,hydrogen cyanide synthase HcnC [EC:1.4.99.5],Non-secreted Toxin
+2770,Prevotella,141_10,63.9,Peptidase_M16,Insulinase (Peptidase family M16),Secreted Toxin
+2770,Prevotella,141_10,107.4,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Secreted Toxin
+2770,Prevotella,141_10,101.5,Peptidase_M16_C,Peptidase M16 inactive domain,Secreted Toxin
+2770,Prevotella,143_2,114.7,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+2770,Prevotella,146_1,53.7,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Secreted Toxin
+2770,Prevotella,146_1,79.7,Peptidase_M16_C,Peptidase M16 inactive domain,Secreted Toxin
+2770,Prevotella,146_1,83.5,Peptidase_M16,Insulinase (Peptidase family M16),Secreted Toxin
+2770,Prevotella,150_1,159.4,Streptopain,Streptopain,Secreted Toxin
+2770,Prevotella,150_1,185.4,speB,streptopain,Secreted Toxin
+2770,Prevotella,150_1,209.7,Peptidase_C10,Peptidase C10 family,Secreted Toxin
+2770,Prevotella,155_8,180.1,tolC,outer membrane protein,Secreted Toxin
+2770,Prevotella,156_17,117,PLDc_2,PLD-like domain,Secreted Toxin
+2770,Prevotella,161_7,43.6,hya,hyaluronoglucosaminidase [EC:3.2.1.35],Non-secreted Toxin
+2770,Prevotella,161_8,79,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Secreted Toxin
+2770,Prevotella,166_1,103.7,Peptidase_M16_C,Peptidase M16 inactive domain,Non-secreted Toxin
+2770,Prevotella,166_1,65.3,Peptidase_M16,Insulinase (Peptidase family M16),Non-secreted Toxin
+2770,Prevotella,166_1,43.3,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Non-secreted Toxin
+2770,Prevotella,177_9,185.3,hlyIII,hemolysin III,Non-secreted Toxin
+2770,Prevotella,185_15,314.3,tlyC,putative hemolysin,Secreted Toxin
+2770,Prevotella,188_1,153.5,NEU1,Sialidase-1,Secreted Toxin
+2770,Prevotella,191_19,272.2,tlyC,putative hemolysin,Non-secreted Toxin
+2770,Prevotella,193_3,47.5,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+3109,Bifidobacterium,42_5,218.2,tlyC,putative hemolysin,Secreted Toxin
+3109,Bifidobacterium,87_11,40.4,Cupin_2,Cupin domain,Non-secreted Toxin
+3109,Bifidobacterium,122_2,79.1,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+3109,Bifidobacterium,143_9,236.7,hlyIII,hemolysin III,Non-secreted Toxin
+3109,Bifidobacterium,169_2,51.1,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+3109,Bifidobacterium,189_2,46,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+3109,Bifidobacterium,191_2,464.2,tlyC,putative hemolysin,Secreted Toxin
+3109,Bifidobacterium,220_4,41.3,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+3109,Bifidobacterium,274_3,81.2,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+3109,Bifidobacterium,318_6,78.8,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+3109,Bifidobacterium,336_8,44.6,PLDc_2,PLD-like domain,Non-secreted Toxin
+3109,Bifidobacterium,346_6,46,Glyoxalase,Glyoxalase/Bleomycin resistance protein/Dioxygenase superfamily,Non-secreted Toxin
+3109,Bifidobacterium,363_3,60.3,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+3190,Chlorobium,61_4,374.1,tolC,outer membrane protein,Secreted Toxin
+3190,Chlorobium,65_2,467.6,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+3190,Chlorobium,89_1,107.7,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+3190,Chlorobium,94_2,250,tolC,outer membrane protein,Secreted Toxin
+3190,Chlorobium,103_7,72.8,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Non-secreted Toxin
+3190,Chlorobium,103_7,72.3,Peptidase_M16_C,Peptidase M16 inactive domain,Non-secreted Toxin
+3190,Chlorobium,103_7,61,Peptidase_M16,Insulinase (Peptidase family M16),Non-secreted Toxin
+3190,Chlorobium,112_2,94.3,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+3190,Chlorobium,112_7,187,tolC,outer membrane protein,Secreted Toxin
+3190,Chlorobium,112_9,544,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+3190,Chlorobium,130_6,72.6,PemK,PemK-like protein,Non-secreted Toxin
+3190,Chlorobium,135_2,50,Cupin_2,Cupin domain,Secreted Toxin
+3190,Chlorobium,206_2,895.2,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+3190,Chlorobium,246_2,90.2,Fe_dep_repr_C,"Iron dependent repressor, metal binding and dimerisation domain",Non-secreted Toxin
+3190,Chlorobium,246_2,42.9,Fe_dep_repress,"Iron dependent repressor, N-terminal DNA binding domain",Non-secreted Toxin
+3190,Chlorobium,249_10,171.5,tolC,outer membrane protein,Secreted Toxin
+3190,Chlorobium,258_5,42.2,Cupin_2,Cupin domain,Non-secreted Toxin
+3190,Chlorobium,258_6,42.1,Epimerase_Csub,UDP-glucose 4-epimerase C-term subunit,Non-secreted Toxin
+3190,Chlorobium,274_3,80.8,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+3190,Chlorobium,279_4,67.8,PLDc_2,PLD-like domain,Non-secreted Toxin
+3190,Chlorobium,291_4,52.2,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+3190,Chlorobium,299_1,352.8,tolC,outer membrane protein,Secreted Toxin
+3190,Chlorobium,299_6,42.7,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+3190,Chlorobium,299_7,61.2,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+3190,Chlorobium,361_10,59.7,Glyoxalase,Glyoxalase/Bleomycin resistance protein/Dioxygenase superfamily,Non-secreted Toxin
+3190,Chlorobium,378_2,549.4,tlyC,putative hemolysin,Non-secreted Toxin
+3190,Chlorobium,380_11,47,Peptidase_S26,"Signal peptidase, peptidase S26",Non-secreted Toxin
+3190,Chlorobium,380_11,52.5,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+3190,Chlorobium,416_1,272.5,tolC,outer membrane protein,Secreted Toxin
+3190,Chlorobium,422_4,276.3,tolC,outer membrane protein,Secreted Toxin
+3190,Chlorobium,447_3,48.6,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+3190,Chlorobium,468_1,110.5,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+3190,Chlorobium,468_2,111.7,tolC,outer membrane protein,Secreted Toxin
+3302,Methanothrix,30_1,67.4,YcfA,YcfA-like protein,Non-secreted Toxin
+3302,Methanothrix,76_4,66.1,YcfA,YcfA-like protein,Non-secreted Toxin
+3302,Methanothrix,77_4,50.2,NTP_transf_2,Nucleotidyltransferase domain,Non-secreted Toxin
+3302,Methanothrix,77_9,144.5,TfuA,TfuA-like protein,Non-secreted Toxin
+3302,Methanothrix,83_4,54.6,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Secreted Toxin
+3302,Methanothrix,102_10,52.5,PLDc_2,PLD-like domain,Non-secreted Toxin
+3302,Methanothrix,130_4,55,Glyoxalase,Glyoxalase/Bleomycin resistance protein/Dioxygenase superfamily,Non-secreted Toxin
+3302,Methanothrix,212_4,536,tlyC,putative hemolysin,Non-secreted Toxin
+3302,Methanothrix,233_3,46.7,PemK,PemK-like protein,Non-secreted Toxin
+3302,Methanothrix,283_4,50.3,Cupin_2,Cupin domain,Non-secreted Toxin
+3302,Methanothrix,288_11,91.2,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+3302,Methanothrix,288_15,114.1,PKD,PKD domain,Non-secreted Toxin
+3302,Methanothrix,298_2,101.6,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+3302,Methanothrix,318_1,439.2,tlyC,putative hemolysin,Secreted Toxin
+3302,Methanothrix,338_1,82.4,tlyC,putative hemolysin,Non-secreted Toxin
+3302,Methanothrix,345_4,67.1,Fe_dep_repress,"Iron dependent repressor, N-terminal DNA binding domain",Non-secreted Toxin
+3302,Methanothrix,345_4,48.7,Fe_dep_repr_C,"Iron dependent repressor, metal binding and dimerisation domain",Non-secreted Toxin
+3302,Methanothrix,348_21,55,Cupin_2,Cupin domain,Non-secreted Toxin
+3302,Methanothrix,357_3,47.1,NTP_transf_2,Nucleotidyltransferase domain,Non-secreted Toxin
+3302,Methanothrix,376_1,113.7,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+3302,Methanothrix,415_2,53.9,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+3302,Methanothrix,430_4,47.1,tlyC,putative hemolysin,Non-secreted Toxin
+3302,Methanothrix,436_4,112.3,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+3302,Methanothrix,436_4,45.2,antibiot_sagB,SagB-type dehydrogenase domain,Non-secreted Toxin
+3302,Methanothrix,453_3,41.6,Zeta_toxin,Zeta toxin,Non-secreted Toxin
+3302,Methanothrix,508_3,123.7,PTS_2-RNA,"RNA 2'-phosphotransferase, Tpt1 / KptA family",Non-secreted Toxin
+3302,Methanothrix,512_3,42.3,YcfA,YcfA-like protein,Non-secreted Toxin
+3302,Methanothrix,534_2,68.2,antibiot_sagB,SagB-type dehydrogenase domain,Non-secreted Toxin
+424,Ligilactobacillus,6_1,58.6,PemK,PemK-like protein,Non-secreted Toxin
+424,Ligilactobacillus,7_5,84.5,tcdAB,toxin A\/B,Non-secreted Toxin
+424,Ligilactobacillus,43_1,62.8,tcdAB,toxin A\/B,Secreted Toxin
+424,Ligilactobacillus,44_2,42.9,tcdAB,toxin A\/B,Secreted Toxin
+424,Ligilactobacillus,45_3,53.5,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+424,Ligilactobacillus,84_2,48.7,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+424,Ligilactobacillus,84_2,43.3,Peptidase_S26,"Signal peptidase, peptidase S26",Non-secreted Toxin
+424,Ligilactobacillus,84_2,40.9,TraF_Ti,conjugative transfer signal peptidase TraF,Non-secreted Toxin
+424,Ligilactobacillus,92_10,73.7,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+424,Ligilactobacillus,94_8,106.3,Fe_dep_repr_C,"Iron dependent repressor, metal binding and dimerisation domain",Non-secreted Toxin
+424,Ligilactobacillus,94_8,62.1,Fe_dep_repress,"Iron dependent repressor, N-terminal DNA binding domain",Non-secreted Toxin
+424,Ligilactobacillus,95_4,65.4,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+424,Ligilactobacillus,116_2,84.5,PLDc_2,PLD-like domain,Non-secreted Toxin
+424,Ligilactobacillus,117_9,44.6,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+424,Ligilactobacillus,131_4,331,tlyC,putative hemolysin,Non-secreted Toxin
+424,Ligilactobacillus,132_2,59.4,Cupin_2,Cupin domain,Non-secreted Toxin
+424,Ligilactobacillus,152_5,209.3,hlyIII,hemolysin III,Non-secreted Toxin
+424,Ligilactobacillus,159_3,66.8,rtxA1,structural toxin protein (hemagglutinin\/hemolysin) RtxA,Non-secreted Toxin
+424,Ligilactobacillus,168_1,61.4,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+424,Ligilactobacillus,173_3,103,PemK,PemK-like protein,Non-secreted Toxin
+424,Ligilactobacillus,189_16,59,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+424,Ligilactobacillus,204_5,44,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Non-secreted Toxin
+424,Ligilactobacillus,204_5,42.3,Peptidase_M16_C,Peptidase M16 inactive domain,Non-secreted Toxin
+424,Ligilactobacillus,204_5,57.5,Peptidase_M16,Insulinase (Peptidase family M16),Non-secreted Toxin
+424,Ligilactobacillus,249_11,43.5,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+424,Ligilactobacillus,250_4,302.2,tlyC,putative hemolysin,Secreted Toxin
+424,Ligilactobacillus,260_3,52.7,entB,probable enterotoxin B,Secreted Toxin
+424,Ligilactobacillus,277_1,41.1,Cupin_2,Cupin domain,Non-secreted Toxin
+424,Ligilactobacillus,301_2,62.6,Epimerase_Csub,UDP-glucose 4-epimerase C-term subunit,Non-secreted Toxin
+424,Ligilactobacillus,311_7,128.6,PLDc_2,PLD-like domain,Non-secreted Toxin
+566,Bifidobacterium,37_15,240.2,hlyIII,hemolysin III,Non-secreted Toxin
+566,Bifidobacterium,59_1,81.4,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+566,Bifidobacterium,77_3,55.9,PLDc_2,PLD-like domain,Non-secreted Toxin
+566,Bifidobacterium,79_11,70.1,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+566,Bifidobacterium,134_4,53.5,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+566,Bifidobacterium,176_17,73.1,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+566,Bifidobacterium,180_3,45.6,PLDc_2,PLD-like domain,Non-secreted Toxin
+566,Bifidobacterium,211_15,41.6,Epimerase_Csub,UDP-glucose 4-epimerase C-term subunit,Non-secreted Toxin
+566,Bifidobacterium,248_2,212.1,tlyC,putative hemolysin,Secreted Toxin
+566,Bifidobacterium,277_3,42.5,Cupin_2,Cupin domain,Non-secreted Toxin
+566,Bifidobacterium,279_17,60.8,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+566,Bifidobacterium,281_5,48.5,TRI12,Fungal trichothecene efflux pump (TRI12),Non-secreted Toxin
+753,Prevotella,23_2,223.4,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+753,Prevotella,32_4,190,hlyIII,hemolysin III,Non-secreted Toxin
+753,Prevotella,44_3,143.3,tolC,outer membrane protein,Non-secreted Toxin
+753,Prevotella,46_4,44.7,hya,hyaluronoglucosaminidase [EC:3.2.1.35],Non-secreted Toxin
+753,Prevotella,86_3,63.8,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+753,Prevotella,117_3,107.8,Nitroreductase,Nitroreductase family,Secreted Toxin
+753,Prevotella,124_5,270.5,tlyC,putative hemolysin,Non-secreted Toxin
+753,Prevotella,129_3,319.7,tlyC,putative hemolysin,Non-secreted Toxin
+753,Prevotella,138_3,45.8,Plasmid_killer,Plasmid maintenance system killer protein,Non-secreted Toxin
+753,Prevotella,142_2,50.1,NEU1,Sialidase-1,Non-secreted Toxin
+753,Prevotella,147_24,300.3,hya,hyaluronoglucosaminidase [EC:3.2.1.35],Secreted Toxin
+753,Prevotella,151_3,40.8,hya,hyaluronoglucosaminidase [EC:3.2.1.35],Secreted Toxin
+753,Prevotella,151_4,185.5,NEU1,Sialidase-1,Secreted Toxin
+753,Prevotella,151_19,102.9,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+753,Prevotella,160_5,44.5,Peptidase_S24,Peptidase S24-like,Non-secreted Toxin
+753,Prevotella,172_14,49.4,Glyoxalase,Glyoxalase/Bleomycin resistance protein/Dioxygenase superfamily,Non-secreted Toxin
+753,Prevotella,173_1,119,tolC,outer membrane protein,Non-secreted Toxin
+753,Prevotella,174_6,65.8,Epimerase_Csub,UDP-glucose 4-epimerase C-term subunit,Non-secreted Toxin
+753,Prevotella,188_6,113.8,PLDc_2,PLD-like domain,Non-secreted Toxin
+753,Prevotella,234_16,945.1,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+753,Prevotella,256_1,52.1,Cupin_2,Cupin domain,Non-secreted Toxin
+753,Prevotella,265_4,53,Cupin_2,Cupin domain,Non-secreted Toxin
+753,Prevotella,270_16,80.2,Peptidase_M16,Insulinase (Peptidase family M16),Secreted Toxin
+753,Prevotella,270_16,96.7,Peptidase_M16_C,Peptidase M16 inactive domain,Secreted Toxin
+753,Prevotella,270_16,59.2,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Secreted Toxin
+753,Prevotella,275_1,54.5,PA14,PA14 domain,Secreted Toxin
+753,Prevotella,281_3,79.7,Peptidase_M16_C,Peptidase M16 inactive domain,Non-secreted Toxin
+753,Prevotella,290_10,93.9,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+753,Prevotella,291_7,188.9,tolC,outer membrane protein,Secreted Toxin
+753,Prevotella,296_8,92.9,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+753,Prevotella,312_11,42,VCBS,"Repeat domain in Vibrio, Colwellia, Bradyrhizobium and Shewanella",Secreted Toxin
+753,Prevotella,321_3,58,APH,Phosphotransferase enzyme family,Non-secreted Toxin
+753,Prevotella,327_1,65.6,hcnC,hydrogen cyanide synthase HcnC [EC:1.4.99.5],Non-secreted Toxin
+753,Prevotella,327_8,1026.2,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+753,Prevotella,327_9,114.4,tolC,outer membrane protein,Secreted Toxin
+753,Prevotella,329_1,96.4,VCBS,"Repeat domain in Vibrio, Colwellia, Bradyrhizobium and Shewanella",Secreted Toxin
+753,Prevotella,346_4,539.4,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+753,Prevotella,346_6,174.1,tolC,outer membrane protein,Secreted Toxin
+753,Prevotella,348_4,105.6,Nitroreductase,Nitroreductase family,Non-secreted Toxin
+753,Prevotella,348_5,107.7,Peptidase_M16,Insulinase (Peptidase family M16),Non-secreted Toxin
+753,Prevotella,348_5,103.4,Peptidase_M16_C,Peptidase M16 inactive domain,Non-secreted Toxin
+753,Prevotella,348_5,59.2,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Non-secreted Toxin
+753,Prevotella,354_2,46.7,tolC,outer membrane protein,Secreted Toxin
+753,Prevotella,354_3,196.6,ACR_tran,AcrB/AcrD/AcrF family,Non-secreted Toxin
+753,Prevotella,364_21,259.3,tolC,outer membrane protein,Non-secreted Toxin
+753,Prevotella,366_1,61.8,Peptidase_M16,Insulinase (Peptidase family M16),Secreted Toxin
+753,Prevotella,366_1,70,Peptidase_M16_C,Peptidase M16 inactive domain,Secreted Toxin
+753,Prevotella,372_6,453.1,ACR_tran,AcrB/AcrD/AcrF family,Secreted Toxin
+753,Prevotella,381_5,60.4,PA14,PA14 domain,Secreted Toxin
+753,Prevotella,398_3,72,Peptidase_M16,Insulinase (Peptidase family M16),Secreted Toxin
+753,Prevotella,398_3,44.3,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Secreted Toxin
+753,Prevotella,408_8,58.5,antibiot_sagB,SagB-type dehydrogenase domain,Secreted Toxin
+753,Prevotella,408_8,90.4,Nitroreductase,Nitroreductase family,Secreted Toxin
+753,Prevotella,413_5,613.5,GGGtGRT,GGGtGRT protein,Non-secreted Toxin
+753,Prevotella,414_5,49,Exo_endo_phos,Endonuclease/Exonuclease/phosphatase family,Non-secreted Toxin
+753,Prevotella,416_6,96.4,Peptidase_M16_C,Peptidase M16 inactive domain,Secreted Toxin
+753,Prevotella,416_6,72.9,Peptidase_M16,Insulinase (Peptidase family M16),Secreted Toxin
+753,Prevotella,416_6,79.7,"PITRM1, PreP, CYM1",presequence protease [EC:3.4.24.-],Secreted Toxin
+753,Prevotella,427_16,107.8,Nitroreductase,Nitroreductase family,Secreted Toxin

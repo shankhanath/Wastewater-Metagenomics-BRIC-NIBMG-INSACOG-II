@@ -1,0 +1,6 @@
+#prepare a text file of the ontology data
+#install lefse from https://github.com/SegataLab/lefse
+
+lefse_format_input.py ontology_data.txt ontology_data.in -c 2 -u 1 -o 1000000
+lefse_run.py ontology_data.in ontology_data.res -l 2.0
+lefse_plot_res.py ontology_data.res ontology_data.png --dpi 600

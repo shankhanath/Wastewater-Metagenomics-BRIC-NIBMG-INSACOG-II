@@ -1,0 +1,31 @@
+MAG_ID,Bacteria,Contig,Contig_ID,ORF,ORF_ID,ARG,AMR_category,AMR_sub_class,Resistance_mechanism,Database,MGE_prediction
+1099,Bacteroides,k127_22963821,549,549_8,2902,ROSA,peptide,peptide antibiotic,antibiotic efflux,DeepARG,chromosome
+1099,Bacteroides,k127_27517739,457,457_3,2461,ADC-19,beta-lactam,cephalosporin,antibiotic inactivation,RGI,plasmid
+1099,Bacteroides,k127_31155614,577,577_1,3073,ADEF,multidrug,fluoroquinolone antibiotic;tetracycline antibiotic,antibiotic efflux,RGI,chromosome
+1099,Bacteroides,k127_36876113,110,110_14,652,ADEF,multidrug,fluoroquinolone antibiotic;tetracycline antibiotic,antibiotic efflux,RGI,chromosome
+1099,Bacteroides,k127_5765236,259,259_2,1472,CBLA-1,beta-lactam,cephalosporin,antibiotic inactivation,RGI,chromosome
+1099,Bacteroides,k127_94870363,291,291_3,1653,TMRB,nucleoside,nucleoside antibiotic,reduced permeability to antibiotic,RGI,plasmid
+1872,Bifidobacterium,k127_46995818,258,258_3,1903,ILES,mupirocin,mupirocin,antibiotic target alteration,RGI,plasmid
+1872,Bifidobacterium,k127_52531134,43,43_2,284,ILES,mupirocin,mupirocin,antibiotic target alteration,RGI,chromosome
+1872,Bifidobacterium,k127_72168049,224,224_1,1668,TETW,tetracycline,tetracycline antibiotic,antibiotic target protection,RGI,plasmid
+1872,Bifidobacterium,k127_86502392,18,18_2,90,ILES,mupirocin,mupirocin,antibiotic target alteration,RGI,plasmid
+1872,Bifidobacterium,k127_94683789,107,107_1,832,BLA2,beta-lactam,carbapenem;cephalosporin;penam,antibiotic inactivation,RGI,plasmid
+1936,Limnohabitans,k127_17454762,60,60_9,1833,KSGA,aminoglycoside,aminoglycoside antibiotic,-,DeepARG,chromosome
+1936,Limnohabitans,k127_36532313,62,62_4,1907,BACA,bacitracin,peptide antibiotic,antibiotic target alteration,DeepARG,chromosome
+2639,Bacteroides,k127_22199414,504,504_7,2333,CCRA,beta-lactam,carbapenem,antibiotic inactivation,DeepARG,plasmid
+2639,Bacteroides,k127_78797580,152,152_2,806,TET(31),tetracycline,tetracycline antibiotic,antibiotic efflux,RGI,chromosome
+2770,Prevotella,k127_112475405,181,181_7,1847,UGD,peptide,peptide antibiotic,antibiotic target alteration,DeepARG,phage
+2770,Prevotella,k127_36898131,32,32_9,328,ROSA,peptide,peptide antibiotic,antibiotic efflux,DeepARG,chromosome
+3190,Chlorobium,k127_20918590,452,452_3,2326,ICR-MO,peptide,peptide antibiotic,antibiotic target alteration,RGI,plasmid
+3190,Chlorobium,k127_73484866,67,67_4,341,LLMA,MLS,lincosamide antibiotic,antibiotic target alteration,RGI,chromosome
+3190,Chlorobium,k127_92073061,155,155_6,838,ICR-MO,peptide,peptide antibiotic,antibiotic target alteration,RGI,chromosome
+3302,Methanothrix,k127_48101429,311,311_8,1570,DFRA20,diaminopyrimidine,diaminopyrimidine antibiotic,antibiotic target replacement,RGI,chromosome
+3302,Methanothrix,k127_79451533,299,299_6,1515,EXO-1,beta-lactam,penam,antibiotic inactivation,RGI,chromosome
+424,Ligilactobacillus,k127_113116884,139,139_1,799,RPOB2,multidrug,peptide antibiotic;rifamycin antibiotic,antibiotic target alteration;antibiotic target replacement,DeepARG,chromosome
+424,Ligilactobacillus,k127_56060794,229,229_33,1328,ARLR,unclassified,unclassified,-,DeepARG,chromosome
+3109,Bifidobacterium,k127_122529490,323,323_3,1490,MUXC,multidrug,aminocoumarin antibiotic;macrolide antibiotic;monobactam;tetracycline antibiotic,antibiotic efflux,RGI,plasmid
+3109,Bifidobacterium,k127_123148529,23,23_2,101,VANS,glycopeptide,glycopeptide antibiotic,-,DeepARG,phage
+3109,Bifidobacterium,k127_26622844,146,146_1,685,RPOB mutant,multidrug,peptide antibiotic;rifamycin antibiotic,antibiotic target alteration;antibiotic target replacement,RGI,chromosome
+3109,Bifidobacterium,k127_31956405,170,170_11,798,ERMX,MLS,lincosamide antibiotic;macrolide antibiotic;streptogramin antibiotic,antibiotic target alteration,DeepARG/RGI,chromosome
+566,Bifidobacterium,k127_102397436,67,67_3,423,MUXC,multidrug,aminocoumarin antibiotic;macrolide antibiotic;monobactam;tetracycline antibiotic,antibiotic efflux,RGI,chromosome
+566,Bifidobacterium,k127_60058731,255,255_1,1461,RPOB mutant,multidrug,peptide antibiotic;rifamycin antibiotic,antibiotic target alteration;antibiotic target replacement,DeepARG/RGI,chromosome
