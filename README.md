@@ -9,9 +9,7 @@ input data, R scripts, and a folder-specific README describing the workflow.
 
 ## Repository status
 
-This repository is currently maintained as a private repository during
-manuscript peer review. The repository will be made publicly accessible
-following acceptance/publication of the manuscript.
+This repository is currently maintained by Human Microbiome Research (HMR) Lab, BRIC-NIBMG.
 
 ## Software
 
@@ -26,6 +24,6 @@ Processed datasets and associated tabular materials are made available
 under the Creative Commons Attribution 4.0 International (CC BY 4.0)
 license, unless otherwise stated.
 
-Copyright © 2026 BRIC–National Institute of Biomedical Genomics
+Copyright Â© 2026 BRICâ€“National Institute of Biomedical Genomics
 (BRIC-NIBMG), Department of Biotechnology, Government of India,
 and contributors.
